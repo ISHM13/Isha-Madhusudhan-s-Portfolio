@@ -6,6 +6,8 @@ A portfolio website to creatively, and neatly showcase case studies, projects, a
 ## Key Tools Used: 
 
 ## Website Hierarchy: 
-1) x
-2) x
-3) x
+1) Main Homepage
+2) Designs
+3) Programs
+4) Experiences
+5) 
