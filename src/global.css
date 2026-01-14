@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&display=swap');
+
+:root {
+    --background: #09090B
+}
+
+@layer base {
+    body {
+        font-family: 'IBM Plex Mono', monospace;
+        background-color: var(--background);
+        @apply text-[#71717B] antialiased;
+    }
+
+    h1, h2, h3 {
+        @apply text-white font-bold tracking-tight;
+    }
+}
+
+@layer components {
+
+    .badge-base {
+        @apply border border-[#3F3F46] px-2 py-0.5 text-[12px] font-normal tracking-wider bg-[#27272A] uppercase;
+    }
+
+    .green-badge-box {
+        @apply badge-base text-[#00C950];
+    }
+
+    .gray-badge-box {
+        @apply badge-base text-[#9F9FA9];
+    }
+
+    .red-badge-box {
+        @apply badge-base bg-[#E7000B] text-[#FFFFFF] border border-[#FB2C36];
+    }
+
+    .next-options-button {
+        @apply place-items-center border border-[#3F3F46] px-2 py-0.5 h-[34px] w-auto text-[#9F9FA9] font-normal bg-[#27272A] hover:bg-[#155DFC] hover:border-[#2B7FFF] hover:text-[#FFFFFF];
+    }
+
+    .button-not-available {
+        @apply place-items-center next-options-button bg-[#27272A] border border-[#3F3F46] text-[#9F9FA9] hover:bg-[#27272A] hover:border-[#3F3F46] hover:text-[#9F9FA9];
+    }
+
+    .top-banner {
+        @apply bg-[#18181B] text-[#71717B] py-2 px-4  flex items-center gap-x-4 justify-center gap-4 overflow-y-auto overflow-x-clip whitespace-nowrap 
+        text-[12px];
+    }
+
+    .view-details-button {
+        @apply border border-[#3F3F46] bg-[#27272A] text-[#9F9FA9] font-[12px] hover:bg-[#82181A] hover:text-[#FF6467];
+    }
+
+    .inner-black-box {
+        @apply border border-[#27272A] bg-[#09090B]
+    }
+}
