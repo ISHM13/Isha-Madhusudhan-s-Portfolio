@@ -61,7 +61,7 @@ INSERT INTO Tool (
 (18, 'IntelliJ')
 (19, 'Java');
 
-INSERT INTO DesignProject (
+INSERT INTO Project (
     ProjectID, 
     DesignProject,
     ProgrammingProject,
@@ -106,7 +106,7 @@ INSERT INTO DesignProject (
     (30, TRUE, TRUE, 'My Personal Finance Transaction Log', 'Designer and Developer', FALSE, 'Personal',
     "TBD",
     19),
-    (30, TRUE, TRUE, 'The Clean Slate: Email Dashboard and Tracker', 'Designer and Developer', FALSE, 'Personal',
+    (31, TRUE, TRUE, 'The Clean Slate: Email Dashboard and Tracker', 'Designer and Developer', FALSE, 'Personal',
     "TBD",
     19);
 
@@ -119,7 +119,7 @@ INSERT INTO Experience (
     EndDate
 ) VALUES
 (100, "Generate, Product Development Studio in the Sherman Center", "Software Designer", 
-"Northeastern University, Boston, MA", 2025-09-01, 2025-12-13), 
-(101, "Princeton IT Services", "UI/UX Intern", "Princeton, New Jersey", 2025-07-01, 2025-08-01), 
-(102, "Princeton IT Services", "Digital Media Intern", "Princeton, New Jersey", 2023-06-01, 2023-08-01),
-(103, "Code Ninjas", "Coding Instructor", "Robbinsville, New Jersey", 2023-11-01, 2024-06-01);
+"Northeastern University, Boston, MA", '2025-09-01', '2025-12-13'), 
+(101, "Princeton IT Services", "UI/UX Intern", "Princeton, New Jersey", '2025-07-01', '2025-08-01'), 
+(102, "Princeton IT Services", "Digital Media Intern", "Princeton, New Jersey", '2023-06-01', '2023-08-01'),
+(103, "Code Ninjas", "Coding Instructor", "Robbinsville, New Jersey", '2023-11-01', '2024-06-01');

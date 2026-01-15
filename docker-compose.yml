@@ -1,0 +1,22 @@
+services:
+  db:
+    image: mysql:8.0
+    restart: always
+    environment:
+      MYSQL_DATABASE: 'Portfolio'
+      MYSQL_ROOT_PASSWORD: 'Portfolio13m!'
+    ports:
+      - '3306:3306'
+    volumes:
+      - ./init.sql:/docker-entrypoint-initdb.d/portfolio_db.sql
+
+  api:
+    build: ./backend
+    ports:
+      - '5000:5000'
+    environment:
+      DB_HOST: db
+      DB_USER: root
+      DB_PASSWORD: Portfolio13m!
+    depends_on:
+      - db
