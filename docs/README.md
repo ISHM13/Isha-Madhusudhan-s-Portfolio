@@ -8,6 +8,7 @@ A portfolio website to creatively, and neatly, showcase case studies, projects, 
 * React Framework (with Node.js)
 
 ## Languages:
+* SQL
 * Javascript
 * HTML
 * CSS
