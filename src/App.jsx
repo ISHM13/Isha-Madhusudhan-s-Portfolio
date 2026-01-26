@@ -1,7 +1,7 @@
 {/* Main "container" portion of the program */}
 
 import {useState, useEffect} from 'react';
-import MarketHome from './pages/MarketHome';
+import MarketHome from './pages/PortfolioHome';
 
 function App() {
     const [items, setItems] = useState([]);

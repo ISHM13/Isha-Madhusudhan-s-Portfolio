@@ -1,12 +1,10 @@
 /**
- * Dark Vault Homepage: Hero Section + All Item overview cards
- * 
- * TODO: Pagination
+ * Portfolio Homepage: 
  */
 
 import { useState } from 'react';
 import ItemCard from '../components/ItemCard';
-import ItemDetails from './ItemDetails';
+import ItemDetails from './DesignProjectsPage';
 
 
 export default function MarketHome({items}) {

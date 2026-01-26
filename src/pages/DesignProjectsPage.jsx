@@ -2,18 +2,7 @@
 
 /**
  * To do:
-    * Limited time offer banner at the very top
-    * Pagination (back button to homepage)
-    * Warning: this many ppl viewing the page banner (red banner can be reused)
-    * Large picture (left)
-    * Review Boxes (left)
-    * Item Name
-    * Badges (hot, verified, trusted)
-    * price
-    * seller
-    * in stock
-    * secure, instant, rated badges
-    * Buy Now CTA
+    *
  */
 
 import { useState } from 'react';
