@@ -13,10 +13,11 @@ services:
   api:
     build: ./backend
     ports:
-      - '5001:5000'
+      - '3000:3000'
     environment:
       DB_HOST: db
       DB_USER: root
       DB_PASSWORD: Portfolio13m!
+      DB_NAME: Portfolio
     depends_on:
       - db

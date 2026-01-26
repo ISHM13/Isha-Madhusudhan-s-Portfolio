@@ -1,6 +1,6 @@
-const express = require('express');
+import express from 'express';
 const router = express.Router();
-const db = require('../config/database');
+import db from '../config/database.js';
 
 // GET all tools
 router.get('/', async (req, res) => {
@@ -49,4 +49,4 @@ router.post('/', async (req, res) => {
   }
 });
 
-module.exports = router;
+export default router;

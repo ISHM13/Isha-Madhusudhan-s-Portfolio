@@ -1,9 +1,7 @@
-const express = require('express');
+import express from 'express';
 const router = express.Router();
-const db = require('../config/database');
+import db from '../config/database.js';
 
-// GET all experiences with optional filter
-// Supports: ?status=current or ?status=past
 router.get('/', async (req, res) => {
   try {
     const { status } = req.query;
@@ -134,4 +132,4 @@ router.delete('/:experience_id', async (req, res) => {
   }
 });
 
-module.exports = router;
+export default router;

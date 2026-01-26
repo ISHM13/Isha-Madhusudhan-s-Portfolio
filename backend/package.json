@@ -1,6 +1,7 @@
 {
-  "name": "isha-portfolio-backend",
+  "name": "portfolio-api",
   "version": "1.0.0",
+  "type": "module",
   "description": "REST API for portfolio database",
   "main": "server.js",
   "scripts": {

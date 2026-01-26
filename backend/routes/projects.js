@@ -1,9 +1,8 @@
-const express = require('express');
+import express from 'express';
 const router = express.Router();
-const db = require('../config/database');
+import db from '../config/database.js';
 
 // GET all projects with optional filters
-// Supports: ?type=programming, ?type=design, ?tool={tool_id}
 router.get('/', async (req, res) => {
   try {
     const { type, tool } = req.query;
@@ -153,4 +152,4 @@ router.delete('/:project_id', async (req, res) => {
   }
 });
 
-module.exports = router;
+export default router;
