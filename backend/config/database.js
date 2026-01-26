@@ -1,10 +1,10 @@
 const mysql = require('mysql2/promise');
 
 const pool = mysql.createPool({
-    host: 'db',
+    host: 'localhost',
     user: 'root', 
     password: 'password',
     database: 'Portfolio'
 });
 
-module.exports = pool; 
+export default pool.promise(); 
