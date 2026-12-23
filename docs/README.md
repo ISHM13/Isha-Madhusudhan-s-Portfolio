@@ -1,27 +1,38 @@
-# Isha-Madhusudhan-s-Portfolio
+# docs/
 
-## Description: 
-A portfolio website to creatively, and neatly, showcase case studies, projects, and experiences.
+Architecture notes and decision records.
 
-## Key Tools Used: 
-* Figma
-* React Framework (with Node.js)
+## Folder Cleanup (one-time)
 
-## Languages:
-* SQL
-* Javascript
-* HTML
-* CSS
+After the new `frontend/` directory was scaffolded, these old files at the
+repo root became redundant. You can delete them once you've confirmed
+`frontend/` works (`cd frontend && npm install && npm run dev`):
 
-## Website Hierarchy: 
-1) Main Homepage
-2) Designs
-3) Programs
-4) Experiences
+- `src/`                (old frontend root — now `frontend/src/`)
+- `postcss.config.js`   (now `frontend/postcss.config.js`)
+- `tailwind.config.js`  (now `frontend/tailwind.config.js`)
+- `package-lock.json`   (root-level; not needed — `frontend/` has its own)
+- `backend/test-db.js`  (dev scratch file; safe to delete)
+- `backend/config/database.js.save` (old save file; safe to delete)
 
-## Deliverables
-* Figma Design: https://www.figma.com/design/wqTSvMODKBDaKlhEOAYB4K/Portfolio-Website-Design?node-id=2-5&t=2Iz2C8Xvuzr0ntJK-1
+## Architecture Decisions
 
-* LucidChart: https://lucid.app/lucidchart/15dda224-66cb-4624-a61d-d25937c062cd/edit?viewport_loc=498%2C-578%2C1464%2C1779%2C0_0&invitationId=inv_5dde485c-8959-4e5a-a5a6-66e2fc5189df 
+### Why `frontend/` + `backend/` instead of a flat root?
+Keeps the two runtimes cleanly separated. `cd frontend && npm run dev` and
+`cd backend && npm run dev` are unambiguous. Deployment is simpler too —
+Vercel/Netlify auto-detects a `frontend/` subfolder for the React build.
 
+### Why static `data/` files in the frontend?
+Lets the site work without the backend running locally (great for rapid
+UI iteration). Pages import from `data/` directly while building; they can
+swap to `useFetch` once the backend is deployed.
 
+### Resume strategy
+The PDF lives at `frontend/public/resume/resume.pdf` and is served by Vite
+as a static asset. Export from Overleaf → drop in that folder → redeploy.
+No DB changes needed for a resume update.
+
+### Case study base components
+All case studies share four components: `CaseStudyLayout`, `CaseStudyHero`,
+`CaseStudySection`, `CaseStudyGallery`. Adding a new project is copy-paste
+from `_TEMPLATE.jsx` — no layout code to write.
